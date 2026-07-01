@@ -4,7 +4,7 @@ An end-to-end machine learning project to detect spam emails and SMS messages us
 
 ---
 
-## 📋 Project Structure
+## Project Structure
 
 ```
 Spam Detection/
@@ -56,7 +56,7 @@ streamlit run app.py
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - **Name:** UCI SMS Spam Collection
 - **File:** `spam.csv`
@@ -66,7 +66,7 @@ streamlit run app.py
 
 ---
 
-## 🧠 ML Pipeline
+## ML Pipeline
 
 ```
 Raw Text
@@ -89,7 +89,7 @@ Prediction: SPAM / HAM + Confidence Score
 
 ---
 
-## 🏆 Models Compared
+## Models Compared
 
 | Model | Description |
 |---|---|
@@ -107,7 +107,7 @@ Prediction: SPAM / HAM + Confidence Score
 
 ---
 
-## 🌐 Web App Features
+## Web App Features
 
 | Feature | Description |
 |---|---|
@@ -165,4 +165,4 @@ After running the scripts, you'll find these plots in the `plots/` directory:
 
 ---
 
-*Built with ❤️ using Python & scikit-learn*
+
